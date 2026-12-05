@@ -1,37 +1,48 @@
-<div align="center">
-
 # 486 · 作品导航
 
-从 C/C++ 小游戏，到图片社区与桌面创作工具。
+这里收录我做的桌面应用、Web 项目、游戏和创作工具。可以直接下载应用、在线体验，或进入项目仓库查看源码与运行说明。
 
-![C / C++](https://img.shields.io/badge/C%20%2F%20C%2B%2B-00599C?style=flat-square) ![Vue](https://img.shields.io/badge/Vue-42b883?style=flat-square) ![Java](https://img.shields.io/badge/Java-e76f00?style=flat-square)
+[精选作品](#精选作品) · [桌面工具](#桌面工具) · [网页与创作](#网页与创作) · [游戏与练习](#游戏与练习)
 
-</div>
+## 精选作品
 
----
+### Logseq First
 
-这里汇集我的项目与学习练习，点击项目名称可以查看代码、图片和运行说明。
+受 Logseq 启发的本地桌面笔记应用。在日志里用可嵌套的块写笔记，用 `[[页面名]]` 建立双向链接，也可以管理任务和复习记忆卡片。右侧帮助栏内置中文操作指南。使用 Tauri 2、Vue 3、Rust 和 SQLite。
 
-## 桌面工具与 Web 项目
+[下载 Windows 安装包](https://github.com/wek486/logseq-first/releases/latest) · [查看源码](https://github.com/wek486/logseq-first)
 
-| 项目 | 介绍 | 主要方向 |
-| --- | --- | --- |
-| [拾光 Studio](https://github.com/wek486/studio) | Windows 本地图片编辑工作台 | 桌面应用、图像处理 |
-| [Hx 前端](https://github.com/wek486/Hx) | 图片浏览、搜索、账号与社交互动界面 | Vue 3、Vite |
-| [Hx 后端](https://github.com/wek486/hx.h) | 账号、图片查询、关注、点赞与评论接口 | Java、Spring Boot |
-| [Exix](https://github.com/wek486/test) | 画师图片互动社区前端演示 | Vue 3、Pinia |
+### Hx 图片分享社区
 
-## 游戏与基础练习
+支持按关键词搜索图片、分类浏览，以及关注、点赞和评论。前端用 Vue 3，后端用 Spring Boot 和 MyBatis。
 
-| 项目 | 介绍 |
-| --- | --- |
-| [植物大战双人版](https://github.com/wek486/plant_war_duo) | 双人平台对战与游戏框架练习 |
-| [提瓦特大冒险](https://github.com/wek486/Adventure-in-Teyvat) | 角色移动、敌人追踪与动画练习 |
-| [Battle with AI](https://github.com/wek486/Battle-with-AI) | 带敌人 AI 状态机与子弹时间的动作游戏练习 |
-| [哈基米打字竞速](https://github.com/wek486/hajimi666) | 双客户端打字进度竞赛 |
-| [井字棋](https://github.com/wek486/Tic-Tac-Toe) | EasyX 图形交互入门 |
-| [C/C++ 小游戏合集](https://github.com/wek486/486-c-) | 2048、推箱子与贪吃蛇 |
-| [C/C++ 基础练习](https://github.com/wek486/-------) | 模板、递归与二叉树学习记录 |
-| [小游戏练习入口](https://github.com/wek486/-) | 初学小游戏的学习导航 |
+[打开网页](https://wek486.github.io/Hx/#/find) · [前端源码](https://github.com/wek486/Hx) · [后端源码](https://github.com/wek486/hx.h)
 
-部分游戏的完整代码在 `master` 分支，各项目 README 已提供相应入口。
+### 星际交易所 · Astral Exchange
+
+虚构交易模拟游戏。可以直接试玩单人挑战，选择做多或做空、调整杠杆，再对比不同决策带来的结局。
+
+[在线试玩](https://wek486.github.io/astral-exchange/) · [查看源码](https://github.com/wek486/astral-exchange)
+
+## 桌面工具
+
+- **原神启动器** · 使用 Tauri 2、Vue 3 和 Rust 开发的 Windows 桌面启动器。 [下载 Windows 版](https://github.com/wek486/genshin-launcher/releases/latest) · [查看源码](https://github.com/wek486/genshin-launcher)
+- **拾光 Studio** · Windows 本地图片编辑工作台。 [下载 ZIP](https://github.com/wek486/studio/releases/latest) · [查看源码](https://github.com/wek486/studio)
+
+## 网页与创作
+
+- **Hx H5** · Hx 面向手机浏览的 H5 前端。 [打开 H5 页面](https://wek486.github.io/Hxh5/) · [查看源码](https://github.com/wek486/Hxh5)
+- **Exix** · 画师图片互动社区的前端演示，使用 Vue 3 和 Pinia。 [查看源码](https://github.com/wek486/test)
+- **鸣潮角色设定图技能** · 将参考图转为半写实角色设定图，提供面部特写和正、侧、背三视图，仓库含中文使用说明和生成示例。 [查看示例与说明](https://github.com/wek486/role_image)
+
+## 游戏与练习
+
+- [植物大战双人版](https://github.com/wek486/plant_war_duo) · 双人平台对战与游戏框架练习。
+- [提瓦特大冒险](https://github.com/wek486/Adventure-in-Teyvat) · 角色移动、敌人追踪与动画练习。
+- [Battle with AI](https://github.com/wek486/Battle-with-AI) · 带敌人 AI 状态机与子弹时间的动作游戏练习。
+- [哈基米打字竞速](https://github.com/wek486/hajimi666) · 双客户端打字进度竞赛。
+- [井字棋](https://github.com/wek486/Tic-Tac-Toe) · EasyX 图形交互入门。
+
+**C/C++ 学习记录** · [小游戏合集（2048、推箱子、贪吃蛇）](https://github.com/wek486/486-c-) · [模板、递归与二叉树](https://github.com/wek486/-------) · [小游戏练习入口](https://github.com/wek486/-)
+
+部分游戏的完整代码在 `master` 分支，具体运行方式见各项目 README。
