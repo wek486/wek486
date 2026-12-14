@@ -1,10 +1,6 @@
 <div align="center">
 
-## 👋 你好，我是 486
-
-**Java 后端方向，正在找实习**　·　关注高并发下的正确性、分布式一致性和故障恢复
-<br/>也写 Vue 3 前端和 Tauri / Rust 桌面应用
-
+## 👋 你好，这是我和ai一起弄的作品
 ![Java](https://img.shields.io/badge/Java-21-orange?logo=openjdk&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?logo=springboot&logoColor=white)
 ![Spring Cloud](https://img.shields.io/badge/Spring%20Cloud-6DB33F?logo=spring&logoColor=white)
