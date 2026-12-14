@@ -25,7 +25,9 @@
 
 校园综合服务平台，包含二手交易、限量领券、即时聊天、跑腿、社区活动和商家工作台，提供网页、小程序、Windows 桌面端和管理后台。后端使用 Spring Cloud 微服务，搭配 MySQL、Redis、RabbitMQ 和 Elasticsearch；前端使用 Vue 3、uni-app 和 Tauri 2。
 
-[在线体验](https://wek486.github.io/starhub/) · [查看源码](https://github.com/wek486/starhub) · [下载 Release](https://github.com/wek486/starhub/releases/latest) · [架构说明](https://github.com/wek486/starhub/blob/main/docs/16-architecture.md) · [压测原始数据](https://github.com/wek486/starhub/tree/main/docs/loadtest)
+[服务器版（真实后端）](http://114.55.145.30/) · [纯前端体验版](https://wek486.github.io/starhub/) · [查看源码](https://github.com/wek486/starhub) · [下载 Release](https://github.com/wek486/starhub/releases/latest) · [架构说明](https://github.com/wek486/starhub/blob/main/docs/16-architecture.md) · [压测原始数据](https://github.com/wek486/starhub/tree/main/docs/loadtest)
+
+演示账号：`student1` / `starhub`（`student2`、`student3` 同密码）
 
 ## 精选作品
 
